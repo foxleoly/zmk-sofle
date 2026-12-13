@@ -27,7 +27,7 @@ layers:
   - O
   - P
   - {t: \, s: '|'}
-  - {t: '$$mdi:keyboard-esc$$', h: '$$mdi:apple-keyboard-control$$'}
+  - {t: '$$mdi:keyboard-tab$$', h: '$$mdi:apple-keyboard-control$$'}
   - A
   - S
   - D
@@ -393,5 +393,8 @@ layers:
 combos:
 - p: [1, 15, 29]
   k: '&soft_off'
+- p: [34, 35]
+  k: $$mdi:keyboard-esc$$
+  l: [QWERTY]
 - p: [39, 51]
   k: $$mdi:alpha-w-box$$
